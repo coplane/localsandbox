@@ -3,6 +3,8 @@ name = "localsandbox"
 version = "0.3.2"
 description = "A python SDK for a agentfs + just-bash + pyodide agent sandbox."
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.12"
 dependencies = [
     "pydantic>=2.11.0",

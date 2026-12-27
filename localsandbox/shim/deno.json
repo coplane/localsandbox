@@ -4,10 +4,10 @@
   },
   "nodeModulesDir": "auto",
   "imports": {
-    "just-bash": "npm:just-bash",
-    "agentfs-sdk": "npm:agentfs-sdk",
-    "agentfs-sdk/just-bash": "npm:agentfs-sdk/just-bash",
-    "pyodide": "npm:pyodide"
+    "just-bash": "npm:just-bash@2.14.5",
+    "agentfs-sdk": "npm:agentfs-sdk@0.5.3",
+    "agentfs-sdk/just-bash": "npm:agentfs-sdk@0.5.3/just-bash",
+    "pyodide": "npm:pyodide@0.29.1"
   },
   "tasks": {
     "run": "deno run --allow-read --allow-write --allow-env --allow-net --allow-ffi --allow-run src/server.ts",
